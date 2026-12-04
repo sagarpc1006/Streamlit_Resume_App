@@ -22,7 +22,7 @@ sidebar = st.sidebar.radio(
 skills ={
     '1] Programming Language : ':'Python, SQL & Java.',
     '2] Database : ':'MySQL, PostgreSQL & MongoDB.',
-    '3] Framework : ':'Numpy, Pandas, Matplot, Seaborn, FastAPI & Streamlit.',
+    '3] Framework : ':'Numpy, Pandas, Matplot, Seaborn,Django, FastAPI & Streamlit.',
     '4] Tools : ':'VSCode, Antigravity, Postman, Power BI, Git & GitHub.',
 }
 hello={
@@ -84,7 +84,7 @@ elif sidebar == 'Education':
             st.write('MAR 2025')
 
     st.write('')
-    with st.expander('Higher Secondary Certificate'):
+    with st.expander('Secondary School Certificate'):
         st.write('Dr. D.Y Patil English Medium School')
         col1,col2=st.columns(2)
         with col1:
@@ -93,7 +93,45 @@ elif sidebar == 'Education':
             st.write('MAR 2023')
 
 elif sidebar=='Experience':
-    pass 
+    st.title('My Experience : ')
+    st.header('Hackathons : ')
+    st.markdown("""
+            <style>
+            div[data-testid="stExpander"] summary {
+                min-height: 3.5rem;
+                padding: 0.8rem;
+            }
+        
+            div[data-testid="stExpander"] summary p {
+                font-size: 25px !important;
+            }
+        
+            div[data-testid="stExpander"] div[data-testid="stMarkdownContainer"] p {
+                font-size: 22px !important;
+            }
+            </style>
+            """, unsafe_allow_html=True)
+    
+    with st.expander('Hackoverflow 4.0 : '):
+        col1,col2=st.columns(2)
+        with col1:
+            st.write('Skills : Django, GitHub & sqlite')
+        with col2:
+            st.write('MAR 2026')
+    st.write('')
+    with st.expander('Varithon : '):
+        col1,col2=st.columns(2)
+        with col1:
+            st.write('Skills : Django, React & MySQL')
+        with col2:
+            st.write('AUG 2026')
+    st.write('')
+    with st.expander('Kurukshetra : '):
+        col1,col2=st.columns(2)
+        with col1:
+            st.write('Skills : FastAPI, React & PostgreSQL')
+        with col2:
+            st.write('SEP 2026')
 
 elif sidebar == 'Contact Details':
     st.title('Get In Touch')
@@ -117,8 +155,8 @@ elif sidebar == 'Contact Details':
 
     with st.expander('Linkedin : '):
         st.write('https://www.linkedin.com/in/sagar-yadav-3b4381384/')
-    with st.expander('GitHub'):
+    with st.expander('GitHub : '):
         st.write('https://github.com/sagarpc1006')
-    with st.expander('Email'):
+    with st.expander('Email : '):
         st.write('sagarpc1006@gmail.com')
     
