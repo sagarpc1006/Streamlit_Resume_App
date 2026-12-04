@@ -32,6 +32,6 @@ An interactive resume website built with Streamlit. Use the sidebar to explore S
 
 ## Live Demo
 
-Link : 
+Link : https://sagar-yadav-resume-app.streamlit.app/
 
 ---
